@@ -1,0 +1,37 @@
+# Copyright (c) 2026 Edward Chalk <edward.chalk@sapientronic.ai>. MIT licence with attribution; see LICENSE.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ergoforge"
+version = "1.0.0"
+description = "A small library and local page: every answer as a piece of knowledge holds it, with its grounds."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MIT-with-attribution"
+license-files = ["LICENSE"]
+authors = [{ name = "Edward Chalk", email = "edward.chalk@sapientronic.ai" }]
+# The three requirements. hole-form and certified-maths are at the exact releases that ergoforge/hole_form_pin.json and
+# ergoforge/certified_maths_pin.json pin, and each requirement is moved together with its pin. NumPy is any release from 1.24.
+dependencies = ["hole-form==1.6.1", "certified-maths==2.0", "numpy>=1.24"]
+classifiers = [
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/pcoz/ergoforge"
+Repository = "https://github.com/pcoz/ergoforge"
+Issues = "https://github.com/pcoz/ergoforge/issues"
+
+[tool.setuptools]
+packages = ["ergoforge"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+ergoforge = ["hole_form_pin.json", "certified_maths_pin.json"]

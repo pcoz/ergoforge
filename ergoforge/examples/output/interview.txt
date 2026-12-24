@@ -1,0 +1,127 @@
+===== Applicant 1: income verified, no debt, project starts in time =====
+
+  Asked:  Is it so that the applicant's income is verified?    Reply:  yes
+  Asked:  Is it so that the applicant has an outstanding debt to the scheme?    Reply:  no
+  Asked:  Is it so that the project starts within twelve months?    Reply:  yes
+  Never asked:  nothing
+
+ASKED, standing in "eligibility for the grant" (a grants officer):   Is it so that the application is eligible?
+This case:   one application: the applicant's income is verified; it is not so that the applicant has an outstanding debt to the scheme; the project starts within twelve months.
+
+As this piece holds:   YES.
+
+Why:
+  The applicant's income is verified.   (this case; the applicant; sure)
+  It is not so that the applicant has an outstanding debt to the scheme.   (this case; the applicant; sure)
+  The project starts within twelve months.   (this case; the applicant; sure)
+  If all of these are so: the applicant's income is verified; it is not so that the applicant has an outstanding debt to the scheme; the project starts within twelve months; then the application is eligible.   (statement 1; the scheme rules; sure)
+
+How it holds:    Always.  Every statement used holds always.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== Applicant 2: income not verified =====
+
+  Asked:  Is it so that the applicant's income is verified?    Reply:  no
+  Never asked:  the applicant has an outstanding debt to the scheme; the project starts within twelve months
+
+ASKED, standing in "eligibility for the grant" (a grants officer):   Is it so that the application is eligible?
+This case:   one application: it is not so that the applicant's income is verified.
+
+As this piece holds:   NO.
+
+Why:
+  It is not so that the applicant's income is verified.   (this case; the applicant; sure)
+  The application is eligible only if the applicant's income is verified.   (statement 2; the scheme rules; sure)
+
+How it holds:    Always.  Every statement used holds always.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== Applicant 3: does not know whether the income is verified; the rest is in order =====
+
+  Asked:  Is it so that the applicant's income is verified?    Reply:  I do not know
+  Asked:  Is it so that the applicant has an outstanding debt to the scheme?    Reply:  no
+  Asked:  Is it so that the project starts within twelve months?    Reply:  yes
+  Never asked:  nothing
+
+ASKED, standing in "eligibility for the grant" (a grants officer):   Is it so that the application is eligible?
+This case:   one application: it is not so that the applicant has an outstanding debt to the scheme; the project starts within twelve months.
+
+As this piece holds:   NOT SETTLED.
+
+It turns on:
+  if it is not so that the applicant's income is verified:   NO.
+  if the applicant's income is verified:   YES.
+  if it is not so that the application is eligible:   NO.
+  if the application is eligible:   YES.
+Sure to settle it, however they fall:  the applicant's income is verified;  or the application is eligible.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== Applicant 4: does not know about the income, and has a debt to the scheme =====
+
+  Asked:  Is it so that the applicant's income is verified?    Reply:  I do not know
+  Asked:  Is it so that the applicant has an outstanding debt to the scheme?    Reply:  yes
+  Never asked:  the project starts within twelve months
+
+ASKED, standing in "eligibility for the grant" (a grants officer):   Is it so that the application is eligible?
+This case:   one application: the applicant has an outstanding debt to the scheme.
+
+As this piece holds:   NO.
+
+Why:
+  The applicant has an outstanding debt to the scheme.   (this case; the applicant; sure)
+  If the applicant has an outstanding debt to the scheme, then it is not so that the application is eligible.   (statement 3; the scheme rules; sure)
+
+How it holds:    Always.  Every statement used holds always.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== The scheme adds residence in the region.  No line of the interview's code is changed =====
+
+  Asked:  Is it so that the applicant's income is verified?    Reply:  yes
+  Asked:  Is it so that the applicant has an outstanding debt to the scheme?    Reply:  no
+  Asked:  Is it so that the project starts within twelve months?    Reply:  yes
+  Asked:  Is it so that the applicant is resident in the region?    Reply:  no
+  Never asked:  nothing
+
+ASKED, standing in "eligibility for the grant" (a grants officer):   Is it so that the application is eligible?
+This case:   one application: the applicant's income is verified; it is not so that the applicant has an outstanding debt to the scheme; the project starts within twelve months; it is not so that the applicant is resident in the region.
+
+As this piece holds:   NO.
+
+Why:
+  It is not so that the applicant is resident in the region.   (this case; the applicant; sure)
+  The application is eligible only if the applicant is resident in the region.   (statement 5; the scheme rules; sure)
+
+How it holds:    Always.  Every statement used holds always.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== Had the officer added the requirement and left the statement of what is enough as it was =====
+
+ASKED, standing in "eligibility for the grant" (a grants officer):   Is it so that the application is eligible?
+This case:   an applicant who meets the first three conditions and lives elsewhere: the applicant's income is verified; it is not so that the applicant has an outstanding debt to the scheme; the project starts within twelve months; it is not so that the applicant is resident in the region.
+
+No answer is given.  This is a finding about the piece and the case.
+  These cannot all stand:
+    The applicant's income is verified.   (this case; the applicant; sure)
+    It is not so that the applicant has an outstanding debt to the scheme.   (this case; the applicant; sure)
+    The project starts within twelve months.   (this case; the applicant; sure)
+    It is not so that the applicant is resident in the region.   (this case; the applicant; sure)
+    If all of these are so: the applicant's income is verified; it is not so that the applicant has an outstanding debt to the scheme; the project starts within twelve months; then the application is eligible.   (statement 1; the scheme rules; sure)
+    The application is eligible only if the applicant is resident in the region.   (statement 5; the scheme rules; sure)
+  One of these, or a particular of the case, needs to change.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.

@@ -1,0 +1,2 @@
+# Kept outputs are compared byte for byte, so files are checked out with LF on every system.
+* text=auto eol=lf

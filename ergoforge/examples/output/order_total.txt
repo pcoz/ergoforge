@@ -1,0 +1,61 @@
+You are sure, on the order policy, that the total is worked out as the goods value plus the delivery charge.
+
+===== order 1: the parts =====
+ASKED, standing in "orders" (a shop's manager):   Is it so that a manager must approve the order?
+This case:   order 1: the parts: the goods value, 4,800 pound; the delivery charge, 300 pound.
+
+As this piece holds:   YES.
+
+Why:
+  If the order is large, then a manager must approve the order.   (statement 2; the order policy; sure)
+  The order is large.   (worked out, from the delivery charge, 300 pound (the order form; sure); the goods value, 4,800 pound (the order form; sure); the total is worked out as the goods value plus the delivery charge (statement 1; the order policy; sure); the limit is more than 5,000 pound)
+
+How it holds:    Always.  Every statement used holds always.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== order 2: the total =====
+ASKED, standing in "orders" (a shop's manager):   Is it so that a manager must approve the order?
+This case:   order 2: the total: the total, 5,100 pound.
+
+As this piece holds:   YES.
+
+Why:
+  If the order is large, then a manager must approve the order.   (statement 2; the order policy; sure)
+  The order is large.   (worked out, from the total, 5,100 pound (the order form; sure); the limit is more than 5,000 pound)
+
+How it holds:    Always.  Every statement used holds always.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== order 3: the goods value only =====
+ASKED, standing in "orders" (a shop's manager):   Is it so that a manager must approve the order?
+This case:   order 3: the goods value only: the goods value, 4,800 pound.
+
+As this piece holds:   NOT SETTLED.
+
+It turns on:
+  if the order is large:   YES.
+  if it is not so that a manager must approve the order:   NO.
+  if a manager must approve the order:   YES.
+Sure to settle it, however they fall:  a manager must approve the order.
+  Whether the order is large is worked out from amounts.  Wanted:  the delivery charge (not given).
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== order 4: a total that does not agree with its parts =====
+ASKED, standing in "orders" (a shop's manager):   Is it so that a manager must approve the order?
+This case:   order 4: a total that does not agree with its parts: the total, 5,100 pound; the goods value, 100 pound; the delivery charge, 100 pound.
+
+No answer is given.  This is a finding about the piece and the case.
+  These cannot all stand:
+    The amounts given do not agree with how the total is worked out.   (by the arithmetic of the amounts; from the delivery charge, 100 pound (the order form; sure); the goods value, 100 pound (the order form; sure); the total, 5,100 pound (the order form; sure); the total is worked out as the goods value plus the delivery charge (statement 1; the order policy; sure))
+  One of these, or a particular of the case, needs to change.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.

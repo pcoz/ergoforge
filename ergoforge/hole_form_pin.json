@@ -1,0 +1,5 @@
+{
+ "_note": "The one pin of hole-form, from which ErgoForge takes its searches over sets, its 'what would settle it' and its clash finder. ErgoForge holds no copy of the library. It is the installed package, or the folder named by the environment variable HOLE_FORM_HOME. Wherever it is read from, release_sha256 must be the sha256 of the release manifest, and every file the manifest names must have the bytes it names. A pin that does not hold is an error at the first search. To move it: change release and release_sha256 together, and the requirement in pyproject.toml with them; run the tests; then run python -B ergoforge/hole_form_pin.py.",
+ "release": "hole-form-1.6.1",
+ "release_sha256": "82031c76b2d98b32c2d2ec65a5a33f699169d03e84b90251b51cc6e13395beaf"
+}

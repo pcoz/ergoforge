@@ -1,0 +1,172 @@
+ergoforge piece, stored form 3
+identifier: d8e29ad862264fd9b55cd3e0c93dc2ff
+revision: 1db7da80450ed3294399
+about: "Whether a Hallow Creek Sailing Club dinghy may go out: the morning check, passing a boat, and what makes a boat fit"
+by: "The bosun of Hallow Creek Sailing Club; I have checked the club dinghies every session morning for twelve years"
+confirmed by: "The bosun, Hallow Creek Sailing Club"
+leaves out: "Whether the session is running at all (the officer of the day's business)"
+leaves out: "Who may sail in what wind (the officer of the day's business)"
+leaves out: "Any particular day or any particular boat on a particular day"
+complete: "Which boats I have passed that day: if a boat is not chalked up on the board in the dinghy park, it has not been passed"
+source s1: "The club's boat book, which my predecessor wrote and I keep up"
+source s2: "The makers' handbooks for the Lasers and the Toppers"
+source s3: "My own twelve years of doing the morning check"
+thing boat-passed: "the boat is passed"
+  also called: "the bosun has passed the boat at the morning check that day"
+thing boat-goes-out: "the boat goes out"
+  also called: "the club boat goes out"
+thing boat-chalked-up: "the boat is chalked up on the board"
+  also called: "the boat is chalked up on the board in the dinghy park"
+thing boat-fit: "the boat is fit"
+thing hull-sound: "the hull is sound"
+thing buoyancy-good: "the buoyancy is good"
+thing rudder-sound: "the rudder is sound"
+thing bung: "the bung is in"
+thing ropes-sound: "the ropes are sound"
+thing buoyancy-bag-torn: "a buoyancy bag is torn or flat"
+thing buoyancy-tank-leaks: "a buoyancy tank leaks"
+thing there-water-buoyancy: "there is water in a buoyancy tank"
+thing boat-wayfarer-1: "the boat is Wayfarer 1 or Wayfarer 2 and the tank holds no more than about a cupful"
+  also called: "the boat is Wayfarer 1 or Wayfarer 2 and there is no more than about a cupful of water in the tank"
+thing rudder-cracked-fitting: "the rudder has a cracked fitting"
+thing spare-rudder-fitted: "the spare rudder is fitted"
+  also called: "the spare rudder has been fitted in its place"
+thing boat-left-uncovered: "the boat was left uncovered in rain overnight"
+thing there-rainwater-hull: "there is rainwater in the hull"
+
+statement 1: is required for
+  this: boat-passed
+  that: boat-goes-out
+  holds: always
+  on: s1, s3
+  held: sure
+  said: "No club boat goes out unless I have passed it at the morning check that day."
+  confirmed: yes
+
+statement 2: is required for
+  this: boat-chalked-up
+  that: boat-passed
+  holds: always
+  on: s3
+  held: sure
+  said: "When I pass a boat I chalk its name up on the board in the dinghy park. The board is the whole list: if a boat isn't chalked up, it hasn't been passed, whatever anyone tells you."
+  confirmed: yes
+
+statement 3: is sufficient for
+  this: boat-chalked-up
+  that: boat-passed
+  holds: always
+  on: s3
+  held: sure
+  said: "When I pass a boat I chalk its name up on the board in the dinghy park. The board is the whole list: if a boat isn't chalked up, it hasn't been passed, whatever anyone tells you. (the other direction, which you said also holds)"
+  confirmed: yes
+
+statement 4: is required for
+  this: boat-fit
+  that: boat-passed
+  holds: always
+  on: s3
+  held: sure
+  said: "I pass every boat that I find fit, and I pass nothing that isn't."
+  confirmed: yes
+
+statement 5: is sufficient for
+  this: boat-fit
+  that: boat-passed
+  holds: always
+  on: s3
+  held: sure
+  said: "I pass every boat that I find fit, and I pass nothing that isn't. (the other direction, which you said also holds)"
+  confirmed: yes
+
+statement 6: is defined as
+  this: hull-sound, buoyancy-good, rudder-sound, bung, ropes-sound
+  that: boat-fit
+  holds: always
+  on: s1, s3
+  held: sure
+  said: "A boat is fit to go out when five things are right: the hull is sound, the buoyancy is good, the rudder is sound, the bung is in, and the ropes are sound. If any one of those five is wrong, the boat is not fit."
+  confirmed: yes
+
+statement 7: is sufficient for
+  this: buoyancy-bag-torn
+  that: not buoyancy-good
+  holds: always
+  on: s1, s3
+  held: sure
+  said: "A buoyancy bag that is torn or flat means the buoyancy is not good. There is no exception to that, ever."
+  confirmed: yes
+
+statement 8: is sufficient for
+  this: buoyancy-tank-leaks
+  that: not buoyancy-good
+  holds: always
+  on: s1, s3
+  held: sure
+  said: "A buoyancy tank that leaks means the buoyancy is not good. There is no exception to that, ever: a boat with failed buoyancy can turn into a boat that sinks under someone."
+  confirmed: yes
+
+statement 9: is sufficient for
+  this: there-water-buoyancy
+  that: buoyancy-tank-leaks
+  holds: normally
+  except when: boat-wayfarer-1; if unknown: take as not; held: fairly sure
+  on: s3
+  held: sure
+  said: "Water in a buoyancy tank normally means the tank is leaking. The exception is the two old Wayfarers, Wayfarer 1 and Wayfarer 2: their tanks have always wept a little, and up to about a cupful in a tank is nothing; I would not call that a leak. More than a cupful, and I treat it like any other boat. Nobody wrote that down; it is from years of emptying those tanks, and I am fairly sure of it rather than certain."
+  confirmed: yes
+
+statement 10: is sufficient for
+  this: rudder-cracked-fitting
+  that: not rudder-sound
+  holds: always
+  except when: spare-rudder-fitted; if unknown: hold back
+  on: s1, s3
+  held: sure
+  said: "A rudder with a cracked fitting is not sound. The exception is when I have fitted the spare rudder in its place, which I do whenever I can; then the rudder is sound. If I cannot tell which rudder is on a boat, I do not take it that the spare is on: I leave the question until I have been and looked."
+  confirmed: yes
+
+statement 11: is sufficient for
+  this: spare-rudder-fitted
+  that: rudder-sound
+  holds: always
+  on: s3
+  held: sure
+  said: "When I have fitted the spare rudder in place of one with a cracked fitting, the rudder is sound."
+  confirmed: yes
+
+statement 12: brings about
+  this: boat-left-uncovered
+  that: there-rainwater-hull
+  holds: always
+  on: s3
+  held: sure
+  said: "A boat left uncovered in rain overnight fills with rainwater in the hull."
+  confirmed: yes
+
+statement 13: is not by itself enough for
+  this: there-rainwater-hull
+  that: not boat-fit
+  holds: always
+  on: s3
+  held: sure
+  said: "Rainwater in the hull makes a boat heavy and slow, but it does not make it unsafe, and I bail it out before I pass it."
+  confirmed: yes
+
+not understood 1: "Topper 3 is a sulker. There is nothing wrong with it and it passes every check, but it fights you on a reach, and beginners in it end up in the water. I would rather it went to someone who has sailed it before. That is not a rule, and I would not stop anyone taking it; it is what I would say if I were asked."
+
+shown at confirmation: "No case has been given yet."
+shown at confirmation: "You said this is complete: \"Which boats I have passed that day: if a boat is not chalked up on the board in the dinghy park, it has not been passed\".  The first build does not reason with that, so anything you have not said I will still treat as not known."
+shown at confirmation: "Statement 1 is the only one that mentions the boat goes out."
+shown at confirmation: "Statement 6 is the only one that mentions the hull is sound."
+shown at confirmation: "Statement 6 is the only one that mentions the bung is in."
+shown at confirmation: "Statement 6 is the only one that mentions the ropes are sound."
+shown at confirmation: "Statement 7 is the only one that mentions a buoyancy bag is torn or flat."
+shown at confirmation: "Statement 9 is the only one that mentions there is water in a buoyancy tank."
+shown at confirmation: "Statement 9 is the only one that mentions the boat is Wayfarer 1 or Wayfarer 2 and the tank holds no more than about a cupful."
+shown at confirmation: "Statement 10 is the only one that mentions the rudder has a cracked fitting."
+shown at confirmation: "Statement 12 is the only one that mentions the boat was left uncovered in rain overnight."
+shown at confirmation: "Statement 12 is the only one that mentions there is rainwater in the hull."
+shown at confirmation: "I did not look for statements that can point different ways: the piece has too many things for this first build's read-back."
+shown at confirmation: "Statement 13 is taken down and kept.  I do not reason with it in this first build, and every answer will list it."
+shown at confirmation: "You told me 1 thing I could not take in.  It is kept in your words, and every answer will list it."

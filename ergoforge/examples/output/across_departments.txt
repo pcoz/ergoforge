@@ -1,0 +1,38 @@
+===== The joint, read back =====
+
+The joint by the process owner between "purchasing" and "finance":
+  1. You are sure that each is so exactly when the other is: the order is approved (purchasing); the PO is in approved status (finance). Why: finance takes the status from purchasing's approval. What may be carried across: what follows from what.
+
+===== Is the payment released?  Asked of finance alone =====
+
+ASKED, standing in "finance" (an accounts clerk):   Is it so that the payment is released?
+This case:   invoice 88213: the invoice matches a PO.
+
+As this piece holds:   NOT SETTLED.
+
+It turns on:
+  if it is not so that the PO is in approved status:   NO.
+  if it is not so that the payment is released:   NO.
+  if the payment is released:   YES.
+Sure to settle it, however they fall:  the payment is released.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  "purchasing" was not consulted.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== The same, taking purchasing into account =====
+
+ASKED, standing in "finance" (an accounts clerk), and taking the other pieces into account through the joints:   Is it so that the payment is released?
+This case:   invoice 88213: the invoice matches a PO.
+
+As these pieces hold, through the joints:   NOT SETTLED.
+
+It turns on:
+  if it is not so that the PO is in approved status:   NO.
+  if it is not so that the payment is released:   NO.
+  if the payment is released:   YES.
+  if it is not so that a manager has signed the order off:   NO.
+  if it is not so that the order is approved:   NO.
+Sure to settle it, however they fall:  the payment is released.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   the pieces "finance" and "purchasing", and the joint by the process owner.  Whether the pieces agree was not checked; the whole was not audited.

@@ -1,0 +1,75 @@
+===== What could account for the slow cylinder? =====
+
+ASKED, standing in "the press's hydraulic circuit" (a hydraulics engineer):   What could account for this: the cylinder is slow?
+This case:   press 4, when the fault was seen: the cylinder is slow; it is not so that the rod seal is leaking.
+
+Taken as observed, for this question:   the cylinder is slow.
+
+As this piece holds:   These could account for it, through what the piece says brings about what.
+
+  Account 1:   the system pressure is low.
+    Through:
+      Where the system pressure is low, that brings it about that the cylinder is slow.   (statement 3; the maker's service manual; sure)
+      How it holds:   Always.  Every statement it runs through holds always, without exception.
+      How firmly:   Sure.
+    In this case:   It can be so.
+
+  Account 2:   the pump is worn.
+    Through:
+      Normally, where the pump is worn, that brings it about that the system pressure is low.   (statement 2; my own experience; fairly sure)
+      Where the system pressure is low, that brings it about that the cylinder is slow.   (statement 3; the maker's service manual; sure)
+      How it holds:   Normally.  Statement 2 holds only normally.
+      How firmly:   Fairly sure.
+    In this case:   It can be so.
+
+Ruled out in this case:
+
+  Account 3:   the rod seal is leaking.
+    Through:
+      Where the rod seal is leaking, that brings it about that the system pressure is low.   (statement 1; the maker's service manual; sure)
+      Where the system pressure is low, that brings it about that the cylinder is slow.   (statement 3; the maker's service manual; sure)
+      How it holds:   Always.  Every statement it runs through holds always, without exception.
+      How firmly:   Sure.
+    In this case:   It is ruled out.
+    What rules it out:   it is not so that the rod seal is leaking (this case).
+
+The piece does not say that nothing else brings this about; it may be so for a reason the piece does not hold.
+
+What would tell them apart:
+  The system pressure is low:   if it is not so that the system pressure is low, that rules out account 1;  if the system pressure is low, that rules out none of them.
+  The pump is worn:   if it is not so that the pump is worn, that rules out account 2;  if the pump is worn, that rules out none of them.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== What if the pump were worn: would the cylinder be slow? =====
+
+ASKED, standing in "the press's hydraulic circuit" (a hydraulics engineer):   What if the pump is worn: would it be so that the cylinder is slow?
+This case:   press 4, a supposition: nothing given.
+
+As this piece holds:   YES, in the normal course.
+
+Supposed:   that the pump is worn.  Only what that brings about is changed.  The statements that would bring it about are set aside, and so is any statement of another kind that mentions it; every other statement holds as before.
+
+Why:
+  Normally, where the pump is worn, that brings it about that the system pressure is low.   (statement 2; my own experience; fairly sure)
+  Where the system pressure is low, that brings it about that the cylinder is slow.   (statement 3; the maker's service manual; sure)
+
+How it holds:    Normally.  Statement 2 holds only normally, so the conclusion does.
+How firmly:      Fairly sure.  The least firm holding used is held fairly sure.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== The same question to a piece that says only what goes together =====
+
+ASKED, standing in "the press's hydraulic circuit" (a hydraulics engineer):   What could account for this: the cylinder is slow?
+This case:   press 4: the cylinder is slow.
+
+This piece cannot say.
+  It holds nothing about what brings it about that the cylinder is slow.
+  Its statements that mention "the cylinder is slow" (statement 1) say what goes together.
+  An account needs a statement of what brings it about, held always or normally.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.

@@ -1,0 +1,5 @@
+{
+ "_note": "The pin of certified-maths, by which ErgoForge works out the limits a piece sets on its amounts. It is the installed package, or the folder named by the environment variable CERTIFIED_MATHS_HOME. To move it: change release and release_sha256 together, and the requirement in pyproject.toml with them.",
+ "release": "certified-maths-2.0",
+ "release_sha256": "fdab3f3c1ac2df978e443f7b3bd50cf03fccb19061295455c121394106ccf923"
+}

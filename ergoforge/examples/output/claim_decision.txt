@@ -1,0 +1,83 @@
+===== The first statement, read back as it is said =====
+
+You are sure, on the policy wording, 2026 edition, that normally, if water escaped from a pipe and the contents are damaged, then the loss is covered, unless the home had been unoccupied for more than thirty days.
+
+This means: where water escaped from a pipe and the contents are damaged, I will conclude that the loss is covered, unless something in the case goes against it. Where the home had been unoccupied for more than thirty days, the statement does not apply. Where I do not know whether the home had been unoccupied for more than thirty days, I will take it that it is not so, and I will say that I did.
+It does not mean that, where the loss is covered, water escaped from a pipe and the contents are damaged. And it does not mean that, where not all of these is so: water escaped from a pipe; the contents are damaged, it is not so that the loss is covered.
+
+===== Is the loss covered? =====
+
+ASKED, standing in "household contents cover" (a claims specialist):   Is it so that the loss is covered?
+This case:   claim HC-20417: water escaped from a pipe; the contents are damaged; the policy carries the accidental damage extension.
+
+As this piece holds:   YES, in the normal course.
+
+Why:   2 lines of reasoning.  They are shown apart and not combined.
+  Line 1:
+    Water escaped from a pipe.   (this case; the claim form; sure)
+    The contents are damaged.   (this case; the claim form; sure)
+    Normally, if water escaped from a pipe and the contents are damaged, then the loss is covered, unless the home had been unoccupied for more than thirty days.   (statement 1; the policy wording, 2026 edition; sure)
+    This line would be defeated by learning:  that the home had been unoccupied for more than thirty days.
+  Line 2:
+    The contents are damaged.   (this case; the claim form; sure)
+    The policy carries the accidental damage extension.   (this case; the claim form; sure)
+    Normally, if the policy carries the accidental damage extension and the contents are damaged, then the loss is covered.   (statement 2; the policy wording, 2026 edition; sure)
+  This would be overturned by learning:  that the policyholder caused the damage deliberately.
+  Of these, the opposite would follow from learning:  that the policyholder caused the damage deliberately, always.
+  None of these is recorded for this case.
+
+How it holds:    Normally.  Statements 1 and 2 hold only normally, so the conclusion does.
+How firmly:      each line separately, not combined:  line 1 sure;  line 2 sure.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== The handler learns that the home had been unoccupied =====
+
+Conclusions withdrawn by learning it:  none.
+
+ASKED, standing in "household contents cover" (a claims specialist):   Is it so that the loss is covered?
+This case:   claim HC-20417: water escaped from a pipe; the contents are damaged; the policy carries the accidental damage extension; the home had been unoccupied for more than thirty days.
+
+As this piece holds:   YES, in the normal course.
+
+Why:
+  The contents are damaged.   (this case; the claim form; sure)
+  The policy carries the accidental damage extension.   (this case; the claim form; sure)
+  Normally, if the policy carries the accidental damage extension and the contents are damaged, then the loss is covered.   (statement 2; the policy wording, 2026 edition; sure)
+  This would be overturned by learning:  that the policyholder caused the damage deliberately.
+  Of these, the opposite would follow from learning:  that the policyholder caused the damage deliberately, always.
+  None of these is recorded for this case.
+
+How it holds:    Normally.  Statement 2 holds only normally, so the conclusion does.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== The handler learns instead that the damage was deliberate =====
+
+Withdrawn: the earlier conclusion about whether the loss is covered.
+Withdrawn: the earlier conclusion about whether the policyholder caused the damage deliberately.
+
+ASKED, standing in "household contents cover" (a claims specialist):   Is it so that the loss is covered?
+This case:   claim HC-20417: water escaped from a pipe; the contents are damaged; the policy carries the accidental damage extension; the policyholder caused the damage deliberately.
+
+As this piece holds:   NO.
+
+Why:
+  The policyholder caused the damage deliberately.   (this case; the claim form; sure)
+  If the policyholder caused the damage deliberately, then it is not so that the loss is covered.   (statement 3; the policy wording, 2026 edition; sure)
+
+How it holds:    Always.  Every statement used holds always.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Note:  in this case something held normally gives way.  That is how the piece is meant to work, and it is not a fault.
+  What gives way:  statement 2 (normally, if the policy carries the accidental damage extension and the contents are damaged, then the loss is covered) and statement 1 (normally, if water escaped from a pipe and the contents are damaged, then the loss is covered, unless the home had been unoccupied for more than thirty days).
+  It gives way to:  water escaped from a pipe (this case);  the contents are damaged (this case);  the policyholder caused the damage deliberately (this case);  if the policyholder caused the damage deliberately, then it is not so that the loss is covered.
+  It gives way to:  the contents are damaged (this case);  the policy carries the accidental damage extension (this case);  the policyholder caused the damage deliberately (this case);  if the policyholder caused the damage deliberately, then it is not so that the loss is covered.
+  At read-back you were shown: "Statements 1 and 3 can point different ways.  Statement 1 holds normally and statement 3 always, so where both apply, statement 3 will prevail.  Is that what you intend?"  You confirmed the piece.
+  At read-back you were shown: "Statements 2 and 3 can point different ways.  Statement 2 holds normally and statement 3 always, so where both apply, statement 3 will prevail.  Is that what you intend?"  You confirmed the piece.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.

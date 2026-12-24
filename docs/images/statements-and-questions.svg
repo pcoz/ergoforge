@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 420" width="984" height="420" role="img" aria-label="One set of statements, written once and confirmed by its author, answers six forms of question">
+<title>One set of statements, written once and confirmed by its author, answers six forms of question</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6675"/></marker></defs>
+<rect x="0.5" y="0.5" width="983" height="419" rx="10" fill="#ffffff" stroke="#d5dce4"/>
+<text x="492" y="30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1c2430" text-anchor="middle">Six forms of question put to one set of statements</text>
+<rect x="20" y="136" width="300" height="180" rx="8" fill="#fff6df" stroke="#d9b64a" stroke-width="1.2"/>
+<text x="170" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f5f8b" text-anchor="middle">One set of statements</text>
+<text x="170" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">written once, in sentences</text>
+<text x="170" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">each with how it holds,</text>
+<text x="170" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">its source and its firmness</text>
+<text x="170" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">read back to its author and confirmed</text>
+<rect x="420" y="52" width="544" height="48" rx="8" fill="#f3f6f9" stroke="#9aa7b5" stroke-width="1.2"/>
+<text x="434" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f5f8b" text-anchor="start">Is it so?</text>
+<text x="434" y="89" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1c2430" text-anchor="start">it follows, its denial follows or neither does</text>
+<line x1="322" y1="226" x2="417" y2="76" stroke="#5b6675" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="420" y="112" width="544" height="48" rx="8" fill="#f3f6f9" stroke="#9aa7b5" stroke-width="1.2"/>
+<text x="434" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f5f8b" text-anchor="start">Could it be so?</text>
+<text x="434" y="149" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1c2430" text-anchor="start">one way in which it could be so, if there is one</text>
+<line x1="322" y1="226" x2="417" y2="136" stroke="#5b6675" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="420" y="172" width="544" height="48" rx="8" fill="#f3f6f9" stroke="#9aa7b5" stroke-width="1.2"/>
+<text x="434" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f5f8b" text-anchor="start">Why?</text>
+<text x="434" y="209" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1c2430" text-anchor="start">each line of reasoning that is enough for it</text>
+<line x1="322" y1="226" x2="417" y2="196" stroke="#5b6675" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="420" y="232" width="544" height="48" rx="8" fill="#f3f6f9" stroke="#9aa7b5" stroke-width="1.2"/>
+<text x="434" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f5f8b" text-anchor="start">What would settle it?</text>
+<text x="434" y="269" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1c2430" text-anchor="start">the facts that would decide an open question</text>
+<line x1="322" y1="226" x2="417" y2="256" stroke="#5b6675" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="420" y="292" width="544" height="48" rx="8" fill="#f3f6f9" stroke="#9aa7b5" stroke-width="1.2"/>
+<text x="434" y="312" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f5f8b" text-anchor="start">What if?</text>
+<text x="434" y="329" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1c2430" text-anchor="start">what would be different if something were made so</text>
+<line x1="322" y1="226" x2="417" y2="316" stroke="#5b6675" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="420" y="352" width="544" height="48" rx="8" fill="#f3f6f9" stroke="#9aa7b5" stroke-width="1.2"/>
+<text x="434" y="372" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f5f8b" text-anchor="start">What could account for it?</text>
+<text x="434" y="389" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1c2430" text-anchor="start">the possible causes of something observed and those ruled out</text>
+<line x1="322" y1="226" x2="417" y2="376" stroke="#5b6675" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="170" y="344" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5b6675" text-anchor="middle">No function is written for any of the six.</text>
+<text x="170" y="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5b6675" text-anchor="middle">Each is worked out from the statements</text>
+<text x="170" y="376" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5b6675" text-anchor="middle">and the facts of a case.</text>
+</svg>

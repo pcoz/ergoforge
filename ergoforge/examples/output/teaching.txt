@@ -1,0 +1,32 @@
+===== Does the hammer land first? =====
+
+ASKED, standing in "falling objects" (a student):   Is it so that the hammer lands first?
+This case:   the textbook's example: the hammer is heavier than the feather; they are dropped together in a vacuum.
+
+No answer is given.  This is a finding about the piece and the case.
+  These cannot all stand:
+    The hammer is heavier than the feather.   (this case; the textbook, chapter 3; sure)
+    They are dropped together in a vacuum.   (this case; the textbook, chapter 3; sure)
+    If the hammer is heavier than the feather, then the hammer lands first.   (statement 1; what I believe; sure)
+    If they are dropped together in a vacuum, then it is not so that the hammer lands first.   (statement 2; the textbook, chapter 3; sure)
+  One of these, or a particular of the case, needs to change.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== The student qualifies the first statement, and asks again =====
+
+ASKED, standing in "falling objects" (a student):   Is it so that the hammer lands first?
+This case:   the textbook's example: the hammer is heavier than the feather; they are dropped together in a vacuum.
+
+As this piece holds:   NO.
+
+Why:
+  They are dropped together in a vacuum.   (this case; the textbook, chapter 3; sure)
+  If they are dropped together in a vacuum, then it is not so that the hammer lands first.   (statement 2; the textbook, chapter 3; sure)
+
+How it holds:    Always.  Every statement used holds always.
+How firmly:      Sure.  Every holding used is one the author is sure of.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.

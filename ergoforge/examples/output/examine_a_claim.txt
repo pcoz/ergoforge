@@ -1,0 +1,62 @@
+===== From what the analyst knows apart from the claim: what could account for the fall? =====
+
+ASKED, standing in "last month's fall in sales" (an analyst):   What could account for this: sales fell?
+This case:   weeks 12 and 13: the new checkout page was launched; prices were raised; sales fell.
+
+Taken as observed, for this question:   sales fell.
+
+As this piece holds:   These could account for it, through what the piece says brings about what.
+
+  Account 1:   prices were raised.
+    Through:
+      Normally, where prices were raised, that brings it about that sales fell.   (statement 1; three years of sales reports; sure)
+      How it holds:   Normally.  Statement 1 holds only normally.
+      How firmly:   Sure.
+    In this case:   It is so, always.
+
+As this piece holds it, one of these must be so.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== With the claim added as a hypothesis, held unsure =====
+
+ASKED, standing in "last month's fall in sales" (an analyst):   What could account for this: sales fell?
+This case:   weeks 12 and 13: the new checkout page was launched; prices were raised; sales fell.
+
+Taken as observed, for this question:   sales fell.
+
+As this piece holds:   These could account for it, through what the piece says brings about what.
+
+  Account 1:   prices were raised.
+    Through:
+      Normally, where prices were raised, that brings it about that sales fell.   (statement 1; three years of sales reports; sure)
+      How it holds:   Normally.  Statement 1 holds only normally.
+      How firmly:   Sure.
+    In this case:   It is so, always.
+
+  Account 2:   the new checkout page was launched.
+    Through:
+      Normally, where the new checkout page was launched, that brings it about that sales fell.   (statement 2; my own judgement: the claim under examination; unsure)
+      How it holds:   Normally.  Statement 2 holds only normally.
+      How firmly:   Unsure.
+    In this case:   It is so, always.
+
+As this piece holds it, one of these must be so.
+
+What would tell them apart:   no single thing that is not known.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.
+
+===== Could sales have fallen in a week with the price rise and without the new page? =====
+
+ASKED, standing in "last month's fall in sales" (an analyst):   Could it be so that sales fell?
+This case:   a week with the price rise and without the new page: prices were raised; it is not so that the new checkout page was launched.
+
+As this piece holds:   YES, it can be so.  It can be so in the normal course.
+
+For example, where:  prices were raised;  sales fell;  it is not so that the new checkout page was launched.
+
+Not taken into account:   nothing you told me was left out.
+Examined:   this piece only.  Whether the pieces agree was not checked; the whole was not audited.

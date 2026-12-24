@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 300" width="984" height="300" role="img" aria-label="An answer says what it concludes and names the facts and statements it rests on, what it took for granted and what gave way">
+<title>An answer says what it concludes and names the facts and statements it rests on, what it took for granted and what gave way</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6675"/></marker></defs>
+<rect x="0.5" y="0.5" width="983" height="299" rx="10" fill="#ffffff" stroke="#d5dce4"/>
+<text x="492" y="30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1c2430" text-anchor="middle">The parts of an answer</text>
+<rect x="20" y="100" width="160" height="104" rx="8" fill="#f3f6f9" stroke="#9aa7b5" stroke-width="1.2"/>
+<text x="100" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f5f8b" text-anchor="middle">A question</text>
+<text x="100" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">about one thing,</text>
+<text x="100" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">asked of a piece</text>
+<text x="100" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">for one case</text>
+<rect x="242" y="56" width="500" height="192" rx="8" fill="#fff6df" stroke="#d9b64a" stroke-width="1.2"/>
+<text x="492" y="80" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f5f8b" text-anchor="middle">An answer</text>
+<text x="264" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="start">the outcome</text>
+<text x="264" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="start">how it holds: always or normally</text>
+<text x="264" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="start">how firmly it is held</text>
+<text x="514" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="start">the facts used, with their sources</text>
+<text x="514" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="start">the statements used, with theirs</text>
+<text x="514" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="start">what was taken for granted</text>
+<text x="514" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="start">what gave way</text>
+<line x1="492" y1="94" x2="492" y2="214" stroke="#d9b64a" stroke-width="1"/>
+<text x="264" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5b6675" text-anchor="start">what it concludes</text>
+<text x="514" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5b6675" text-anchor="start">what it rests on</text>
+<rect x="804" y="100" width="160" height="104" rx="8" fill="#f3f6f9" stroke="#9aa7b5" stroke-width="1.2"/>
+<text x="884" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f5f8b" text-anchor="middle">The reader</text>
+<text x="884" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">a person or a program</text>
+<text x="884" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">can check each ground</text>
+<text x="884" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1c2430" text-anchor="middle">and each assumption</text>
+<line x1="182" y1="152" x2="239" y2="152" stroke="#5b6675" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="744" y1="152" x2="801" y2="152" stroke="#5b6675" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="492" y="276" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5b6675" text-anchor="middle">Each fact and each statement is named with where it came from.</text>
+</svg>
