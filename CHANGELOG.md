@@ -3,6 +3,10 @@
 
 The version follows semantic versioning (semver.org), in the form of PEP 440. The public names it speaks of are listed in `docs/guide.md` under "Public names". A change that breaks a public name needs a new major version, a new public name a new minor version, and a fix a new patch version.
 
+## 1.0.2
+
+The documents say to install ErgoForge from the package index, with `pip install ergoforge`. They described only installing from a copy of the repository. The one-line summary shown on the index is rewritten. The library is the same as in 1.0.1.
+
 ## 1.0.1
 
 The first release on the package index. Version 1.0.0 was not uploaded, because one test failed on Python 3.10, 3.11 and 3.12, and the suite has to pass on every supported version before an upload.

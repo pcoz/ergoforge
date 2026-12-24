@@ -21,13 +21,11 @@ The code of this use case uses only Python's standard library and ErgoForge.
 
 ### ErgoForge
 
-From a copy of this repository:
-
 ```
-pip install .
+pip install ergoforge
 ```
 
-Check the ErgoForge half of the use case, which needs no model:
+The programs of the use case are in this repository. From a copy of it, check the ErgoForge half, which needs no model:
 
 ```
 cd use-cases/with-a-language-model

@@ -57,8 +57,10 @@ rules.state(kind=ef.FOLLOWS_FROM, when=OLD, then=ef.Not(FAIR), holds=ef.ALWAYS, 
 
 ## Run
 
+From a copy of this repository, which holds the program:
+
 ```
-pip install .
+pip install ergoforge
 python use-cases/against-elision/elision.py
 ```
 

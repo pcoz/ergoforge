@@ -433,7 +433,7 @@ class Source(unittest.TestCase):
         r = run_cli(["sheet", "--help"], cwd=ROOT)
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("--export", r.stdout)
-        self.assertEqual(I.__version__, "1.0.1")
+        self.assertEqual(I.__version__, "1.0.2")
 
 
 if __name__ == "__main__":

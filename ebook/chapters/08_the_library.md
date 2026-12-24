@@ -82,7 +82,7 @@ The [guide](../../docs/guide.md#limitations) sets out each point at which the li
 
 ## Further reading
 
-The library is installed from a copy of its repository with `pip install .`, and the [README](../../README.md) has a first example that runs.
+The library is installed with `pip install ergoforge`, and the [README](../../README.md) has a first example that runs.
 
 | Document | Contents |
 |---|---|

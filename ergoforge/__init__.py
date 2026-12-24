@@ -19,7 +19,7 @@ from .readback import Audit
 from .definitions import Definition
 from .session import Session
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 
 __all__ = [
     # what a developer builds with

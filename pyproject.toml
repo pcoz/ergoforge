@@ -5,8 +5,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ergoforge"
-version = "1.0.1"
-description = "A small library and local page: every answer as a piece of knowledge holds it, with its grounds."
+version = "1.0.2"
+description = "Decisions on rules, written as statements in place of IF-THEN-ELSE. Every answer gives its grounds."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "LicenseRef-MIT-with-attribution"

@@ -3,7 +3,15 @@
 
 ## Installation
 
-ErgoForge needs Python 3.10 or later. From a copy of its repository:
+ErgoForge needs Python 3.10 or later.
+
+```
+pip install ergoforge
+```
+
+pip brings the three packages it requires: `hole-form` 1.7 and `certified-maths` 2.0, each at that exact release, and NumPy.
+
+To work with the source, take a copy of ErgoForge's repository and run this in its folder:
 
 ```
 pip install .

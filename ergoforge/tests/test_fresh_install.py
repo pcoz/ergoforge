@@ -101,7 +101,7 @@ class FreshInstall(unittest.TestCase):
     def test_one_command(self):
         after = self._listed()
         added = {k: v for k, v in after.items() if k not in self.before}
-        self.assertEqual(added.pop("ergoforge", None), "1.0.1")
+        self.assertEqual(added.pop("ergoforge", None), "1.0.2")
         self.assertEqual(added.pop("hole-form", None), "1.7")
         self.assertEqual(added.pop("certified-maths", None), "2.0")
         self.assertIsNotNone(added.pop("numpy", None))

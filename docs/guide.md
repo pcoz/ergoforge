@@ -11,13 +11,19 @@ The rules stay as statements of what holds (in the usual term, a declarative rep
 
 ## Installation
 
-ErgoForge needs Python 3.10 or later. From a copy of its repository:
+ErgoForge needs Python 3.10 or later.
+
+```
+pip install ergoforge
+```
+
+pip brings the three packages it requires: `hole-form` 1.7 and `certified-maths` 2.0, each at that exact release, and NumPy. The first two are small libraries in pure Python that ErgoForge checks file by file against the releases it names before it first uses them.
+
+To work with the source, take a copy of ErgoForge's repository and run this in its folder:
 
 ```
 pip install .
 ```
-
-pip fetches its three requirements from the package index: `hole-form` 1.7, `certified-maths` 2.0 and NumPy. The first two are small libraries in pure Python that ErgoForge checks file by file against the releases it names before it first uses them.
 
 The seven example programs described under "Examples" are in the repository's folder `ergoforge/examples`. They are not part of the installed package.
 
