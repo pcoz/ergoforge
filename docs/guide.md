@@ -17,7 +17,7 @@ ErgoForge needs Python 3.10 or later. From a copy of its repository:
 pip install .
 ```
 
-pip fetches its three requirements from the package index: `hole-form` 1.6.1, `certified-maths` 2.0 and NumPy. The first two are small libraries in pure Python that ErgoForge checks file by file against the releases it names before it first uses them.
+pip fetches its three requirements from the package index: `hole-form` 1.7, `certified-maths` 2.0 and NumPy. The first two are small libraries in pure Python that ErgoForge checks file by file against the releases it names before it first uses them.
 
 The seven example programs described under "Examples" are in the repository's folder `ergoforge/examples`. They are not part of the installed package.
 

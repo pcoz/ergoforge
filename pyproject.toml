@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ergoforge"
-version = "1.0.0"
+version = "1.0.1"
 description = "A small library and local page: every answer as a piece of knowledge holds it, with its grounds."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -14,7 +14,7 @@ license-files = ["LICENSE"]
 authors = [{ name = "Edward Chalk", email = "edward.chalk@sapientronic.ai" }]
 # The three requirements. hole-form and certified-maths are at the exact releases that ergoforge/hole_form_pin.json and
 # ergoforge/certified_maths_pin.json pin, and each requirement is moved together with its pin. NumPy is any release from 1.24.
-dependencies = ["hole-form==1.6.1", "certified-maths==2.0", "numpy>=1.24"]
+dependencies = ["hole-form==1.7", "certified-maths==2.0", "numpy>=1.24"]
 classifiers = [
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",

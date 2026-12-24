@@ -412,10 +412,15 @@ class Source(unittest.TestCase):
         finally:
             socket.create_connection = real
 
+    CONNECTING = ("socket", "ssl", "http.client", "http.server", "urllib.request", "urllib3", "ftplib", "smtplib",
+                  "requests")
+
     def test_sheet_loads_no_network_module(self):
+        """The sheet loads no module that can open a connection. urllib.parse is left out because it only takes
+        addresses apart, and on Python 3.12 and earlier the standard library's own path handling loads it."""
         code = ("import sys, json, ergoforge.sheet, ergoforge.sheet_command; "
-                "print(json.dumps(sorted(m for m in sys.modules if m.split('.')[0] in "
-                "('urllib', 'http', 'socket', 'ftplib', 'smtplib', 'requests'))))")
+                "print(json.dumps(sorted(m for m in sys.modules "
+                "if any(m == c or m.startswith(c + '.') for c in %r))))" % (self.CONNECTING,))
         env = dict(os.environ, PYTHONPATH=ROOT)
         r = subprocess.run([sys.executable, "-c", code], cwd=ROOT, env=env, capture_output=True, text=True, timeout=120)
         self.assertEqual(r.returncode, 0, r.stderr)
@@ -428,7 +433,7 @@ class Source(unittest.TestCase):
         r = run_cli(["sheet", "--help"], cwd=ROOT)
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("--export", r.stdout)
-        self.assertEqual(I.__version__, "1.0.0")
+        self.assertEqual(I.__version__, "1.0.1")
 
 
 if __name__ == "__main__":

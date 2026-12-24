@@ -128,7 +128,7 @@ class Installed(unittest.TestCase):
     def test_one_install_command(self):
         added = {k: v for k, v in self._listed().items() if k not in self.before}
         self.assertIsNotNone(added.pop("numpy", None))
-        self.assertEqual(added, {"ergoforge": "1.0.0", "hole-form": PIN["release"].rsplit("-", 1)[1],
+        self.assertEqual(added, {"ergoforge": "1.0.1", "hole-form": PIN["release"].rsplit("-", 1)[1],
                                  "certified-maths": MATHS["release"].rsplit("-", 1)[1]}, added)
         out = self._search()
         self.assertEqual(out.get("ANSWERED"), "([frozenset({1, 2}), frozenset({2, 3})], True)", out)

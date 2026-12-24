@@ -3,6 +3,14 @@
 
 The version follows semantic versioning (semver.org), in the form of PEP 440. The public names it speaks of are listed in `docs/guide.md` under "Public names". A change that breaks a public name needs a new major version, a new public name a new minor version, and a fix a new patch version.
 
+## 1.0.1
+
+The first release on the package index. Version 1.0.0 was not uploaded, because one test failed on Python 3.10, 3.11 and 3.12, and the suite has to pass on every supported version before an upload.
+
+The test checks that the sheet on a piece loads no module that can open a connection. On Python 3.12 and earlier the standard library loads `urllib.parse` when it handles file paths. That module only takes addresses apart, but the test counted it. The test now names the modules that can open a connection.
+
+`hole-form` is required at release 1.7 in place of 1.6.1. No answer, stored file or public name changes.
+
 ## 1.0.0
 
 The first release. It includes amounts worked out from other amounts (`Piece.define`, `Definition`): a limit written once on a total applies whether a case gives the total or its parts. A definition holds together with every amount a case gives, whether or not the case also gives the amount it defines: a total given as a range is narrowed by its parts, a missing part is worked back from the total and the other parts, and amounts that cannot hold with their definitions make the case wanting, whatever is asked. Every smallest set of amounts and definitions that cannot stand together is named, whether or not the piece has a thing, and `clashes_complete` is true only where every such set has been given.
